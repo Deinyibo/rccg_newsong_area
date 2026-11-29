@@ -330,16 +330,11 @@ p {
 
 /* Hero */
 .hero {
-  position: relative;
-  min-height: 100svh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  overflow: hidden;
-  color: var(--on-accent);
+  min-height: 100vh;
+  height: auto !important;
+  padding-top: calc(var(--header-height) + 32px) !important;
+  padding-bottom: var(--section-space);
 }
-
 .hero-media {
   position: absolute;
   inset: 0;
