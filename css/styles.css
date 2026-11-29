@@ -995,3 +995,8 @@ p {
 .bg-surface + .section {
   margin-top: 0;
 }
+.hero h1 {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.1;
+}
