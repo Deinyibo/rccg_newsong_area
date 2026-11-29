@@ -150,12 +150,14 @@ p {
 }
 
 .logo-mark {
-  width: 32px;
-  height: 32px;
+  width: 40px;
+  height: 40px;
   border-radius: 50%;
   background: var(--accent);
   display: grid;
   place-items: center;
+  overflow: hidden;       /* add this */
+  flex-shrink: 0;         /* add this so it doesn't shrink or grow */
 }
 
 .logo-mark svg {
