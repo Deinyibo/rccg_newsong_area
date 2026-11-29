@@ -15,7 +15,7 @@
   --radius-card: 16px;
   --radius-button: 12px;
   --section-space: clamp(64px, 9vw, 120px);
-  --header-height: 72px;
+  --header-height: 88px;
 }
 
 /* Reset */
@@ -160,26 +160,26 @@ p {
   object-fit: contain;
   display: block;
 }
-.logo-text {
+..logo-text {
   display: flex;
   flex-direction: column;
-  font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+  font-family: var(--font-display);
   font-size: 0.95rem;
   font-weight: 700;
   line-height: 1.25;
-  letter-spacing: 0.2px;
+  color: var(--text);
   min-width: 0;
 }
 .logo-text small,
 .logo-text span {
+  font-family: var(--font-body);
   font-size: 0.75rem;
-  font-weight: 500;
+  font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 1.5px;
+  color: var(--accent);
   margin-top: 3px;
-  opacity: 0.85;
 }
-
 @media (min-width: 768px) {
   .logo-mark img { width: 68px; height: 68px; }
   .logo-text { font-size: 1.25rem; }
