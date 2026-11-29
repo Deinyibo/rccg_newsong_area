@@ -330,6 +330,8 @@ p {
 
 /* Hero */
 .hero {
+  position: relative;
+  overflow: hidden;
   min-height: 100vh;
   height: auto !important;
   padding-top: calc(var(--header-height) + 32px) !important;
@@ -361,7 +363,7 @@ p {
 }
 
 .hero-content {
-  background: rgba(30, 36, 34, 0.78);
+  background: rgba(30, 36, 34, 0.5);
   padding: clamp(32px, 6vw, 64px);
   border-radius: var(--radius-card);
   backdrop-filter: blur(4px);
