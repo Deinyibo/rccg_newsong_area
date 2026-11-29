@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sermons & Media — Grace Community Church</title>
+  <meta name="description" content="Watch and listen to sermons from Grace Community Church, browse photo galleries, and subscribe to new messages.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700&family=Figtree:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="kira-kit/kira-motion.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header" data-header-scrolled>
+    <div class="container">
+      <a href="index.html" class="logo" aria-label="Grace Community Church home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M11 2h2v8h8v2h-8v8h-2v-8H3v-2h8z"/></svg>
+        </span>
+        Grace Community Church
+      </a>
+      <button class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="main-nav" aria-label="Toggle menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+      </button>
+      <nav class="main-nav" id="main-nav" data-main-nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="sermons.html" aria-current="page">Sermons & Media</a>
+        <a href="ministries.html">Ministries & Events</a>
+        <a href="give.html">Give</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header" aria-labelledby="sermons-heading">
+      <div class="container">
+        <h1 id="sermons-heading" data-motion="fade-up">Sermons, worship and moments — all in one place.</h1>
+        <p data-motion="fade-up" data-motion-delay="80">Watch full services and sermons on video, listen to messages on the go, and browse photos from Sundays and special events.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="featured-heading">
+      <div class="container">
+        <h2 id="featured-heading" class="section-title" data-motion="fade-up">This week's message.</h2>
+        <div class="featured-media" data-motion="fade-up" data-motion-delay="80">
+          <div class="video-player">
+            <video controls poster="assets/hero.jpg" preload="metadata" width="1280" height="720">
+              <source src="assets/hero.mp4" type="video/mp4">
+              <p>Your browser does not support the video tag.</p>
+            </video>
+          </div>
+          <div class="media-info">
+            <p class="sermon-title">"Walking in Faith" — Pastor [Name] · [Date]</p>
+            <div class="btn-group">
+              <a href="assets/hero.mp4" class="btn btn-primary" download>Watch Now</a>
+              <a href="assets/sample-sermon.wav" class="btn btn-secondary" download>Download Audio</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-surface" aria-labelledby="recent-heading">
+      <div class="container">
+        <h2 id="recent-heading" class="section-title" data-motion="fade-up">Recent sermons.</h2>
+        <div class="sermon-list" data-sermon-list data-motion="fade-up" data-motion-delay="80">
+          <article class="sermon-item" data-audio-src="assets/sample-sermon.wav">
+            <span class="sermon-title">"Love Your Neighbour" — Pastor [Name]</span>
+            <span class="sermon-meta">[Date] · <span data-count-to="38">38</span> min</span>
+            <div class="sermon-actions">
+              <button type="button" class="btn btn-secondary" data-play aria-label="Play">Play</button>
+              <a href="assets/sample-sermon.wav" class="btn btn-outline" download>Audio</a>
+            </div>
+            <audio class="audio-player" src="assets/sample-sermon.wav" preload="metadata"></audio>
+          </article>
+          <article class="sermon-item" data-audio-src="assets/sample-sermon.wav">
+            <span class="sermon-title">"Peace in the Storm" — Pastor [Name]</span>
+            <span class="sermon-meta">[Date] · <span data-count-to="41">41</span> min</span>
+            <div class="sermon-actions">
+              <button type="button" class="btn btn-secondary" data-play aria-label="Play">Play</button>
+              <a href="assets/sample-sermon.wav" class="btn btn-outline" download>Audio</a>
+            </div>
+            <audio class="audio-player" src="assets/sample-sermon.wav" preload="metadata"></audio>
+          </article>
+          <article class="sermon-item" data-audio-src="assets/sample-sermon.wav">
+            <span class="sermon-title">"A Generous Life" — Pastor [Name]</span>
+            <span class="sermon-meta">[Date] · <span data-count-to="35">35</span> min</span>
+            <div class="sermon-actions">
+              <button type="button" class="btn btn-secondary" data-play aria-label="Play">Play</button>
+              <a href="assets/sample-sermon.wav" class="btn btn-outline" download>Audio</a>
+            </div>
+            <audio class="audio-player" src="assets/sample-sermon.wav" preload="metadata"></audio>
+          </article>
+          <article class="sermon-item" data-audio-src="assets/sample-sermon.wav" data-hidden hidden>
+            <span class="sermon-title">"Walking in the Light" — Pastor [Name]</span>
+            <span class="sermon-meta">[Date] · <span data-count-to="40">40</span> min</span>
+            <div class="sermon-actions">
+              <button type="button" class="btn btn-secondary" data-play aria-label="Play">Play</button>
+              <a href="assets/sample-sermon.wav" class="btn btn-outline" download>Audio</a>
+            </div>
+            <audio class="audio-player" src="assets/sample-sermon.wav" preload="metadata"></audio>
+          </article>
+          <article class="sermon-item" data-audio-src="assets/sample-sermon.wav" data-hidden hidden>
+            <span class="sermon-title">"Faith That Works" — Pastor [Name]</span>
+            <span class="sermon-meta">[Date] · <span data-count-to="36">36</span> min</span>
+            <div class="sermon-actions">
+              <button type="button" class="btn btn-secondary" data-play aria-label="Play">Play</button>
+              <a href="assets/sample-sermon.wav" class="btn btn-outline" download>Audio</a>
+            </div>
+            <audio class="audio-player" src="assets/sample-sermon.wav" preload="metadata"></audio>
+          </article>
+          <article class="sermon-item" data-audio-src="assets/sample-sermon.wav" data-hidden hidden>
+            <span class="sermon-title">"The Welcome Table" — Pastor [Name]</span>
+            <span class="sermon-meta">[Date] · <span data-count-to="39">39</span> min</span>
+            <div class="sermon-actions">
+              <button type="button" class="btn btn-secondary" data-play aria-label="Play">Play</button>
+              <a href="assets/sample-sermon.wav" class="btn btn-outline" download>Audio</a>
+            </div>
+            <audio class="audio-player" src="assets/sample-sermon.wav" preload="metadata"></audio>
+          </article>
+        </div>
+        <div data-motion="fade-up">
+          <button type="button" class="btn btn-secondary" data-load-more>Load More Sermons</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="text-center">
+          <h2 id="gallery-heading" class="section-title" data-motion="fade-up">Life at Grace in pictures.</h2>
+          <p class="section-lead" data-motion="fade-up" data-motion-delay="80">Sundays, baptisms, outreaches and everything in between — a glimpse of our family.</p>
+        </div>
+        <div class="gallery-grid" data-motion-stagger="80" data-motion="fade-up">
+          <figure class="gallery-item" data-gallery-item tabindex="0" role="button" aria-label="View larger image of the congregation worshipping">
+            <img src="assets/worship.jpg" alt="The congregation worshipping together on a Sunday morning" width="1280" height="720" loading="lazy">
+            <figcaption class="gallery-caption">Sunday worship</figcaption>
+          </figure>
+          <figure class="gallery-item" data-gallery-item tabindex="0" role="button" aria-label="View larger image of outreach volunteers">
+            <img src="assets/outreach.jpg" alt="Volunteers preparing food parcels for the community outreach" width="1280" height="720" loading="lazy">
+            <figcaption class="gallery-caption">Community outreach</figcaption>
+          </figure>
+          <figure class="gallery-item" data-gallery-item tabindex="0" role="button" aria-label="View larger image of a small group meeting">
+            <img src="assets/small-group.jpg" alt="A midweek small group meeting in a home" width="1024" height="1024" loading="lazy">
+            <figcaption class="gallery-caption">Small group night</figcaption>
+          </figure>
+          <figure class="gallery-item" data-gallery-item tabindex="0" role="button" aria-label="View larger image of the church hall">
+            <img src="assets/hero.jpg" alt="Sunlight filling the church hall before a Sunday service" width="1280" height="720" loading="lazy">
+            <figcaption class="gallery-caption">Before the service</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-surface" aria-labelledby="upload-heading">
+      <div class="container">
+        <div class="text-center">
+          <h2 id="upload-heading" class="section-title" data-motion="fade-up">Share a moment from Grace.</h2>
+          <p class="section-lead" data-motion="fade-up" data-motion-delay="80">This browser demo lets you add photos, videos or audio clips and see them displayed right away. Files stay on your device.</p>
+        </div>
+        <div class="upload-demo" data-motion="fade-up" data-motion-delay="120">
+          <label for="media-upload">Choose photos, videos or audio to preview</label>
+          <input type="file" id="media-upload" data-media-upload accept="image/*,video/*,audio/*" multiple>
+          <p class="hint" style="color: var(--muted); font-size: 0.95rem;">Accepted: images, videos and audio files.</p>
+          <div class="uploaded-media" data-uploaded-media></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="subscribe-heading">
+      <div class="container text-center">
+        <h2 id="subscribe-heading" class="section-title" data-motion="fade-up">Never miss a message.</h2>
+        <p class="section-lead" data-motion="fade-up" data-motion-delay="80">Subscribe on YouTube or follow our audio podcast to get every sermon the moment it's posted.</p>
+        <div class="btn-group" data-motion="fade-up" data-motion-delay="120">
+          <a href="https://www.youtube.com/" class="btn btn-primary" target="_blank" rel="noopener">Subscribe on YouTube</a>
+          <a href="https://podcasts.apple.com/" class="btn btn-secondary" target="_blank" rel="noopener">Follow the Podcast</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo" aria-label="Grace Community Church home">
+            <span class="logo-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M11 2h2v8h8v2h-8v8h-2v-8H3v-2h8z"/></svg>
+            </span>
+            Grace Community Church
+          </a>
+          <p>A place to belong. Sundays 9:00 AM & 11:00 AM · Wednesdays 6:30 PM.</p>
+        </div>
+        <div class="footer-links">
+          <h3>Visit</h3>
+          <a href="about.html">About</a>
+          <a href="ministries.html">Ministries</a>
+          <a href="sermons.html">Sermons</a>
+          <a href="give.html">Give</a>
+        </div>
+        <div class="footer-links">
+          <h3>Connect</h3>
+          <a href="index.html#visit">Plan a visit</a>
+          <a href="ministries.html">Volunteer</a>
+          <a href="sermons.html">Media</a>
+          <a href="give.html">Questions</a>
+        </div>
+        <div class="footer-links">
+          <h3>Service Times</h3>
+          <span>Sunday 9:00 AM</span>
+          <span>Sunday 11:00 AM</span>
+          <span>Wednesday 6:30 PM</span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span data-year></span> Grace Community Church. All rights reserved.</p>
+        <p>[Church address — to be added]</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal-overlay" data-modal-overlay role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-message">
+    <div class="modal">
+      <h3 id="modal-title" data-modal-title>Message</h3>
+      <p id="modal-message" data-modal-message></p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-secondary" data-modal-cancel style="display: none;">Cancel</button>
+        <button type="button" class="btn btn-primary" data-modal-confirm>OK</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" data-lightbox role="dialog" aria-modal="true" aria-label="Image preview">
+    <button type="button" class="lightbox-close" data-lightbox-close aria-label="Close image preview">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+    <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="">
+  </div>
+
+  <script src="kira-kit/kira-motion.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
