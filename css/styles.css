@@ -1,6 +1,5 @@
-/* Grace Community Church — shared styles */
+/* New song Parish— shared styles */
 
-/* Tokens */
 :root {
   --bg: #FFFDF8;
   --surface: #F4EEE2;
@@ -142,22 +141,12 @@ p {
   justify-content: space-between;
   gap: 24px;
 }
+
 .logo-mark img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   border-radius: 50%;
-}
-
-.logo {
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 1.25rem;
-  color: var(--text);
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  min-height: 44px;
 }
 
 .logo-mark {
